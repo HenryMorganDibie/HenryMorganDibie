@@ -3,7 +3,7 @@
 **ML Systems Engineer · Backend & API Engineering · Agentic AI · Credit Risk & Quant Analytics**
 *Open to remote & international engagements — Freelance · Contract · Full-time*
 
-Production-grade ML and backend engineer with 5+ years building systems that run in the real world — not just notebooks. My work spans production APIs and service architecture, agentic pipelines, RAG backends, forecasting infrastructure, credit risk engines, and data platforms, serving clients across fintech, telecom, SaaS, and fixed income.
+Production-grade ML and backend engineer with 6 years building systems that run in the real world — not just notebooks. My work spans production APIs and service architecture, agentic pipelines, RAG backends, forecasting infrastructure, credit risk engines, and data platforms, serving clients across fintech, telecom, SaaS, and fixed income.
 
 Top Rated on Upwork · 100% Job Success Score
 
